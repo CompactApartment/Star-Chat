@@ -1,0 +1,20 @@
+{
+  "active_provider": "openai_compatible",
+  "memory": {
+    "half_life_days": 30,
+    "retrieval_top_k": 5
+  },
+  "providers": {
+    "openai_compatible": {
+      "base_url": "https://api.deepseek.com",
+      "api_key": "YOUR_API_KEY_HERE",
+      "model": "deepseek-v4-flash",
+      "extra_headers": {}
+    },
+    "ollama": {
+      "base_url": "http://localhost:11434",
+      "api_key": "",
+      "model": "llama3"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# ============================================================
+# Star Medical AI — Python 依赖
+# 安装: pip install -r requirements.txt
+# Python: >=3.10
+# ============================================================
+
+# Web 服务器
+# FastAPI + Uvicorn + WebSocket 支持
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+websockets>=12.0
+
+# TUI 终端界面框架
+# 提供 App, Widgets, Screens, CSS 布局等
+textual>=0.52.0,<9.0.0
+
+# OpenAI / 兼容 API 客户端 (DeepSeek, Groq, Ollama 等)
+# 统一使用 openai SDK 调用所有兼容 /v1/chat/completions 的后端
+openai>=1.30.0,<3.0.0
+
+# HTTP 客户端
+# openai SDK 底层依赖，项目中直接用于配置超时等
+httpx>=0.27.0,<1.0.0
+
+# LangGraph — 状态图驱动的 Agent 编排
+# 提供 StateGraph, Checkpointer, interrupt 人工确认等
+langgraph>=0.3.0,<0.5.0
+

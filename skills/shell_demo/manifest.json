@@ -1,0 +1,16 @@
+{
+  "name": "shell_demo",
+  "version": "1.0.0",
+  "description": "演示用：执行一条 Shell 命令并返回输出。需要用户显式确认才会执行。",
+  "permissions": ["exec_shell"],
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "command": {
+        "type": "string",
+        "description": "要执行的 shell 命令，如 'ls -la' 或 'echo hello'"
+      }
+    },
+    "required": ["command"]
+  }
+}

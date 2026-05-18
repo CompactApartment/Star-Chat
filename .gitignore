@@ -1,0 +1,26 @@
+# 配置文件 (含 API Key)
+config.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Claude Code 本地配置
+.claude/
+
+# 运行时数据
+memory/memory_logs/
+memory/memory.db
+memory/chroma_db/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

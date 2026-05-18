@@ -1,0 +1,16 @@
+{
+  "name": "calculator",
+  "version": "1.0.0",
+  "description": "执行数学计算。支持加减乘除、乘方、括号等基本运算。输入一个数学表达式字符串，返回计算结果。",
+  "permissions": [],
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "expression": {
+        "type": "string",
+        "description": "数学表达式，如 '123 * 456' 或 '(2 + 3) * 4'"
+      }
+    },
+    "required": ["expression"]
+  }
+}
